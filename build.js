@@ -661,7 +661,7 @@ function specTable(s, d) {
   }).join("");
   return `<div class="spec-wrap">
     <table class="spec-table"><thead>${head}</thead><tbody>${rows}</tbody></table>
-  </div>${missing.length ? `<div class="spec-note">⚠️ ${d.ui.spec_banner}</div>` : ""}`;
+  </div>`;
 }
 
 // Four "factory evidence" tiles. Labels are editable (zh/en) via /admin,
@@ -947,7 +947,6 @@ function productsBody(t, ui, lang) {
 </div></div>
 <section><div class="container">
   <div class="series-grid">${SERIES.map((s) => seriesCard(s, d, t)).join("\n    ")}</div>
-  <div class="spec-note">⚠️ ${t.p_spec_note}</div>
 </div></section>
 <section class="bg-soft" id="apps"><div class="container">
   <div class="section-head"><h2>${ui.nav}</h2><p>${ui.kicker}</p></div>
@@ -1042,7 +1041,6 @@ function appBody(t, ui, lang, app) {
   <div class="grid-3">
     ${aT.fit.map((p) => `<div class="card fit"><div class="ic">✓</div><p>${p}</p></div>`).join("\n    ")}
   </div>
-  <div class="spec-note">⚠️ ${t.p_spec_note}</div>
 </div></section>
 
 <section><div class="container">
